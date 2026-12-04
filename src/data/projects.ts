@@ -2,6 +2,84 @@ import type { Project } from "../types";
 
 export const projects: Project[] = [
   {
+    slug: "kastio",
+    title: "Kastio",
+    description:
+      "Cast an Android phone, a Linux desktop or a Mac to an LG webOS TV, screen and sound.",
+    longDescription:
+      "Screen and audio casting to LG webOS TVs over your own Wi-Fi, with no account and no cloud. A shared Rust core handles the protocol, transport and discovery, with thin apps on top: an Android sender, Linux and macOS desktop apps, and both a native and a web receiver on the TV.",
+    tags: [
+      "Rust",
+      "Kotlin",
+      "TypeScript",
+      "WebAssembly",
+      "Android",
+      "webOS",
+      "PipeWire",
+    ],
+    highlights: [
+      "Native TV receiver plays through the hardware decoder, about a tenth of a second behind",
+      "Web receiver that runs on every supported TV",
+      "On Linux the TV shows up as a sound output, so you pick which apps play on it",
+      "One-tap casting from a Quick Settings tile, widget, share menu or tray icon",
+      "Shared Rust core with a written wire protocol spec and golden test vectors",
+      "Released for Android, Linux (AppImage and AUR), macOS and webOS",
+    ],
+    links: {
+      github: "https://github.com/Snoozyman/kastio",
+      live: "https://snoozyman.github.io/kastio/",
+    },
+    featured: true,
+  },
+  {
+    slug: "mycel",
+    title: "Mycel",
+    description:
+      "A self-hosted, Typst-native workspace for notes and documents.",
+    longDescription:
+      "A block editor where every page is a plain .typ file underneath, typeset live by Typst as you type. It runs in the browser (Typst compiled to WebAssembly in a Web Worker), as a Tauri desktop app with the native Typst engine, and on Android. Early stage: the offline single-user editor works, and sync and collaboration are next.",
+    tags: [
+      "Rust",
+      "Typst",
+      "Vue",
+      "TypeScript",
+      "Tauri",
+      "WebAssembly",
+      "Tiptap",
+      "Yjs",
+    ],
+    highlights: [
+      "Block editor that round-trips to Typst, with live preview and click-to-jump",
+      "Start pages from any of the ~900 Typst Universe templates",
+      "Citations, cross-references and backlinks",
+      "Plugins are Typst packages with declared network access",
+      "Export to PDF, HTML, .typ or a self-contained .mycel bundle",
+      "Works offline: pages are Yjs documents in IndexedDB or SQLite",
+    ],
+    links: {
+      live: "https://getmycel.dev/",
+    },
+    featured: true,
+  },
+  {
+    slug: "nsh-vue",
+    title: "nsh-vue",
+    description:
+      "Write Native Shell app screens as Vue single-file components.",
+    longDescription:
+      "A compiler that turns Vue single-file components into TSX for Native Shell (NSH), a Rust native UI framework. There is no virtual DOM and no Vue runtime: a ref becomes an NSH signal, and NSH builds the output like any other TSX, so apps can mix .vue and .tsx files freely.",
+    tags: ["Rust", "Vue", "TypeScript", "Compiler"],
+    highlights: [
+      "Supports <script setup>, ref, computed, v-if, v-for and v-model",
+      "Watch mode to run beside nsh dev",
+      "Type errors reported at their .vue lines",
+      "Never overwrites hand-written files",
+    ],
+    links: {
+      github: "https://github.com/Snoozyman/nsh-vue",
+    },
+  },
+  {
     slug: "snoozyman-eu",
     title: "snoozyman.eu",
     description:
