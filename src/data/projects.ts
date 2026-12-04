@@ -27,6 +27,7 @@ export const projects: Project[] = [
       "Works offline: pages are Yjs documents in IndexedDB or SQLite",
     ],
     links: {
+      github: "https://github.com/getmycel/mycel",
       live: "https://getmycel.dev/",
     },
     featured: true,
