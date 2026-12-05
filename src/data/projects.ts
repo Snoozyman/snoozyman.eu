@@ -1,8 +1,19 @@
 import type { Project } from "../types";
+import mycelLight from "../assets/projects/mycel-light.webp";
+import mycelDark from "../assets/projects/mycel-dark.webp";
+import kastioCover from "../assets/projects/kastio.webp";
 
 export const projects: Project[] = [
   {
     slug: "mycel",
+    accent: "#2f6f5e",
+    image: {
+      light: mycelLight,
+      dark: mycelDark,
+      alt: "Mycel editing a page, with the Typst preview beside it",
+      width: 1600,
+      height: 1000,
+    },
     title: "Mycel",
     description:
       "A self-hosted, Typst-native workspace for notes and documents.",
@@ -34,6 +45,13 @@ export const projects: Project[] = [
   },
   {
     slug: "kastio",
+    accent: "#1a9e8f",
+    image: {
+      light: kastioCover,
+      alt: "The Kastio receiver waiting for a cast on the TV",
+      width: 1600,
+      height: 900,
+    },
     title: "Kastio",
     description:
       "Cast an Android phone, a Linux desktop or a Mac to an LG webOS TV, screen and sound.",
@@ -64,6 +82,8 @@ export const projects: Project[] = [
   },
   {
     slug: "nsh-vue",
+    accent: "#b45309",
+    icon: "code",
     title: "nsh-vue",
     description:
       "Write Native Shell app screens as Vue single-file components.",
@@ -82,6 +102,8 @@ export const projects: Project[] = [
   },
   {
     slug: "snoozyman-eu",
+    accent: "#9333ea",
+    icon: "layout",
     title: "snoozyman.eu",
     description:
       "Personal portfolio built with Vue, TypeScript, and Tailwind CSS.",
@@ -100,6 +122,8 @@ export const projects: Project[] = [
   },
   {
     slug: "ktd-website",
+    accent: "#0369a1",
+    icon: "globe",
     title: "Koh Tao Divers — Website",
     description: "A modern, responsive website for a dive school.",
     longDescription:
@@ -119,6 +143,8 @@ export const projects: Project[] = [
   },
   {
     slug: "quefy",
+    accent: "#e11d48",
+    icon: "music",
     title: "Quefy",
     description: "Multi-user YouTube and Spotify audio streaming rooms.",
     longDescription:
@@ -147,6 +173,8 @@ export const projects: Project[] = [
   },
   {
     slug: "ktd-booking",
+    accent: "#0e7490",
+    icon: "calendar",
     title: "Koh Tao Divers — Booking System",
     description:
       "A booking and admin system for a dive school built with Nuxt 4.",

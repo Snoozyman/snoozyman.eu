@@ -28,9 +28,10 @@ useHead({
       class="grid gap-6 sm:grid-cols-2"
     >
       <ProjectCard
-        v-for="project in projects"
+        v-for="(project, i) in projects"
         :key="project.slug"
         :project="project"
+        :wide="i === projects.length - 1 && projects.length % 2 === 1"
       />
     </div>
 

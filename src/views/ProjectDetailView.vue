@@ -2,6 +2,7 @@
 import { useHead } from '@unhead/vue'
 import { useRoute } from 'vue-router'
 import { projects } from '../data/projects'
+import ProjectCover from '../components/ui/ProjectCover.vue'
 
 const route = useRoute()
 const project = projects.find((p) => p.slug === route.params.slug)
@@ -26,18 +27,29 @@ useHead({
       &larr; Back to projects
     </router-link>
 
-    <template v-if="project">
+    <div v-if="project" :style="{ '--accent': project.accent }">
+      <ProjectCover
+        :project="project"
+        eager
+        class="mb-8 rounded-xl border border-line"
+      />
+
+      <p
+        class="mb-2 font-mono text-xs font-medium uppercase tracking-widest text-accent-fg"
+      >
+        Project
+      </p>
       <h1
-        class="mb-2 text-3xl font-bold text-gray-900 dark:text-gray-100"
+        class="mb-4 text-4xl font-bold tracking-tight text-gray-900 dark:text-gray-100"
       >
         {{ project.title }}
       </h1>
 
-      <div class="mb-6 flex flex-wrap gap-2">
+      <div class="mb-6 flex flex-wrap gap-1.5">
         <span
           v-for="tag in project.tags"
           :key="tag"
-          class="rounded-md bg-purple-50 dark:bg-purple-900/30 px-2.5 py-1 text-sm font-medium text-purple-700 dark:text-purple-300"
+          class="rounded-md bg-gray-100 px-2.5 py-1 font-mono text-xs text-gray-600 dark:bg-white/5 dark:text-gray-400"
         >
           {{ tag }}
         </span>
@@ -83,7 +95,7 @@ useHead({
           Live Site
         </a>
       </div>
-    </template>
+    </div>
 
     <div v-else class="py-20 text-center">
       <p class="text-gray-500 dark:text-gray-400">

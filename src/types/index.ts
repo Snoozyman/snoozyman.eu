@@ -10,9 +10,24 @@ export interface Project {
     live?: string
     demo?: string
   }
-  image?: string
+  /** Cover image; `dark` is swapped in when the site is in dark mode. */
+  image?: ProjectImage
+  /** Project colour for its cover, hover border and labels (any CSS colour). */
+  accent?: string
+  /** Lucide icon shown on the fallback cover when there is no image. */
+  icon?: ProjectIcon
   featured?: boolean
 }
+
+export interface ProjectImage {
+  light: string
+  dark?: string
+  alt: string
+  width: number
+  height: number
+}
+
+export type ProjectIcon = 'globe' | 'calendar' | 'music' | 'code' | 'layout'
 
 export interface Skill {
   name: string

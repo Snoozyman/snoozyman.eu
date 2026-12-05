@@ -31,6 +31,23 @@
   --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
 }
 
+/* Accent-coloured text, lifted in dark mode so dark project colours stay readable. */
+@utility text-accent-fg {
+  color: var(--accent);
+  @variant dark {
+    color: color-mix(in oklch, var(--accent) 55%, white);
+  }
+}
+
+/* Fallback cover for projects without a screenshot. */
+@utility cover-fallback {
+  background-color: color-mix(in oklch, var(--accent) 10%, var(--card));
+  background-image:
+    radial-gradient(color-mix(in oklch, var(--accent) 22%, transparent) 1px, transparent 1px),
+    radial-gradient(circle at 75% 15%, color-mix(in oklch, var(--accent) 22%, transparent), transparent 55%);
+  background-size: 18px 18px, 100% 100%;
+}
+
 body {
   margin: 0;
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;

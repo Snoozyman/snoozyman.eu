@@ -2,8 +2,13 @@
 import { useHead } from "@unhead/vue";
 import { GraduationCap, Code, Shield, ArrowRight } from "@lucide/vue";
 import { projects } from "../data/projects";
+import ProjectCard from "../components/ui/ProjectCard.vue";
 
 const featured = projects.filter((p) => p.featured);
+
+// The first card spans the row; a last card that would sit alone spans it too.
+const isLoneLast = (i: number) =>
+  i === featured.length - 1 && (featured.length - 1) % 2 === 1;
 
 useHead({
   title: "snoozyman — software & security",
@@ -137,94 +142,13 @@ useHead({
       </div>
 
       <div class="grid gap-6 sm:grid-cols-2">
-        <router-link
+        <ProjectCard
           v-for="(project, i) in featured"
           :key="project.slug"
-          :to="`/projects/${project.slug}`"
-          :class="[
-            i === 0 ? 'sm:col-span-2 sm:grid sm:grid-cols-2 sm:gap-6' : '',
-            'group rounded-xl border border-line bg-card p-6 transition-all hover:shadow-lg hover:border-purple-300 dark:hover:border-purple-700',
-          ]"
-        >
-          <template v-if="i === 0">
-            <div>
-              <p
-                class="text-xs font-medium uppercase tracking-widest text-purple-600 dark:text-purple-400"
-              >
-                Featured
-              </p>
-              <h3
-                class="mt-2 text-2xl font-bold text-gray-900 dark:text-gray-100 group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors"
-              >
-                {{ project.title }}
-              </h3>
-              <p
-                class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-400"
-              >
-                {{ project.longDescription || project.description }}
-              </p>
-              <div class="mt-4 flex flex-wrap gap-2">
-                <span
-                  v-for="tag in project.tags"
-                  :key="tag"
-                  class="rounded-md bg-purple-50 dark:bg-purple-900/30 px-2 py-1 text-xs font-medium text-purple-700 dark:text-purple-300"
-                >
-                  {{ tag }}
-                </span>
-              </div>
-            </div>
-            <div
-              class="mt-6 flex flex-col justify-between sm:mt-0 sm:border-l sm:border-gray-200 dark:sm:border-gray-800 sm:pl-6"
-            >
-              <div>
-                <p
-                  class="text-xs font-medium uppercase tracking-widest text-gray-400"
-                >
-                  Highlights
-                </p>
-                <ul
-                  class="mt-3 space-y-2 text-sm text-gray-600 dark:text-gray-400"
-                >
-                  <li
-                    v-for="h in project.highlights"
-                    :key="h"
-                    class="flex items-start gap-2"
-                  >
-                    <span
-                      class="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-gray-400"
-                    />
-                    {{ h }}
-                  </li>
-                </ul>
-              </div>
-              <span
-                class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-purple-600 dark:text-purple-400"
-              >
-                View project <ArrowRight class="h-3.5 w-3.5" />
-              </span>
-            </div>
-          </template>
-
-          <template v-else>
-            <h3
-              class="text-lg font-semibold text-gray-900 dark:text-gray-100 group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors"
-            >
-              {{ project.title }}
-            </h3>
-            <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">
-              {{ project.description }}
-            </p>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span
-                v-for="tag in project.tags"
-                :key="tag"
-                class="rounded-md bg-purple-50 dark:bg-purple-900/30 px-2 py-1 text-xs font-medium text-purple-700 dark:text-purple-300"
-              >
-                {{ tag }}
-              </span>
-            </div>
-          </template>
-        </router-link>
+          :project="project"
+          :wide="i === 0 || isLoneLast(i)"
+          :label="i === 0 ? 'Featured' : undefined"
+        />
       </div>
 
       <div class="mt-8 text-center sm:hidden">
