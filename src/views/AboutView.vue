@@ -12,6 +12,15 @@ import {
 } from '@lucide/vue'
 import { skills, skillCategories } from '../data/skills'
 
+const jobs = [
+  { role: 'Website Admin', company: 'Koh Tao Divers Oy', location: 'Thailand', period: 'Jan 2025 – Present' },
+  { role: 'Security Guard', company: 'Securitas Oy', location: 'Olkiluoto', period: 'Feb 2024 – Sep 2024' },
+  { role: 'Mobile Patrol Guard', company: 'Securitas Oy', location: 'Helsinki', period: 'Jan 2022 – Dec 2023' },
+  { role: 'Security Guard', company: 'Securitas Oy', location: 'Olkiluoto', period: 'Feb 2020 – Sep 2020' },
+  { role: 'Mobile Patrol Guard', company: 'Securitas Oy', location: 'Pori', period: 'May 2017 – Dec 2021' },
+  { role: 'Order Maintainer', company: 'Satakunnan Moniosaajat', location: 'Pori', period: 'May 2015 – May 2017' },
+]
+
 useHead({
   title: 'About — snoozyman',
   meta: [
@@ -143,7 +152,7 @@ useHead({
     <section class="mb-32">
       <div class="mb-10">
         <p
-          class="text-sm font-medium uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500"
+          class="font-mono text-sm font-medium uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500"
         >
           Career
         </p>
@@ -152,83 +161,41 @@ useHead({
         </h2>
       </div>
 
-      <div
-        class="flex gap-0 overflow-x-auto pb-4 sm:gap-4 sm:overflow-visible"
-      >
+      <!-- Vertical below lg, horizontal from lg up -->
+      <ol class="relative lg:grid lg:grid-cols-6">
+        <!-- lg: one line from the first dot's centre to the last -->
         <div
-          v-for="(job, i) in [
-            {
-              role: 'Website Admin',
-              company: 'Koh Tao Divers Oy',
-              location: 'Thailand',
-              period: 'Jan 2025 &ndash; Present',
-            },
-            {
-              role: 'Security Guard',
-              company: 'Securitas Oy',
-              location: 'Olkiluoto',
-              period: 'Feb 2024 &ndash; Sep 2024',
-            },
-            {
-              role: 'Mobile Patrol Guard',
-              company: 'Securitas Oy',
-              location: 'Helsinki',
-              period: 'Jan 2022 &ndash; Dec 2023',
-            },
-            {
-              role: 'Security Guard',
-              company: 'Securitas Oy',
-              location: 'Olkiluoto',
-              period: 'Feb 2020 &ndash; Sep 2020',
-            },
-            {
-              role: 'Mobile Patrol Guard',
-              company: 'Securitas Oy',
-              location: 'Pori',
-              period: 'May 2017 &ndash; Dec 2021',
-            },
-            {
-              role: 'Order Maintainer',
-              company: 'Satakunnan Moniosaajat',
-              location: 'Pori',
-              period: 'May 2015 &ndash; May 2017',
-            },
-          ]"
+          aria-hidden="true"
+          class="absolute top-[calc(2rem-1px)] right-[calc(100%/12)] left-[calc(100%/12)] hidden h-0.5 bg-line lg:block"
+        />
+        <li
+          v-for="(job, i) in jobs"
           :key="job.role + job.period"
-          class="relative flex min-w-[220px] flex-col items-center sm:min-w-0 sm:flex-1"
+          class="relative border-l-2 border-line pb-8 pl-6 last:pb-0 lg:border-l-0 lg:pb-0 lg:pl-0 lg:text-center"
         >
-          <p
-            class="mb-2 whitespace-nowrap text-xs font-medium text-gray-400 dark:text-gray-500"
-            v-html="job.period"
+          <span
+            aria-hidden="true"
+            class="absolute top-1 -left-[9px] h-4 w-4 rounded-full border-2 border-purple-500 lg:static lg:mx-auto lg:mt-6 lg:block"
+            :class="i === 0 ? 'bg-purple-500' : 'bg-surface'"
           />
-          <div class="relative flex w-full items-center">
-            <div
-              v-if="i > 0"
-              class="h-0.5 flex-1 bg-line"
-            />
-            <div
-              class="z-10 h-4 w-4 shrink-0 rounded-full border-2 border-purple-500 bg-surface"
-            />
-            <div
-              v-if="i < 6 - 1"
-              class="h-0.5 flex-1 bg-line"
-            />
-          </div>
-          <div class="mt-3 text-center">
-            <h3
-              class="text-sm font-semibold text-gray-900 dark:text-gray-100"
-              v-html="job.role"
-            />
-            <p
-              class="text-xs text-gray-500 dark:text-gray-400"
-              v-html="job.company"
-            />
-            <p class="text-xs text-gray-400 dark:text-gray-500">
-              {{ job.location }}
-            </p>
-          </div>
-        </div>
-      </div>
+          <p
+            class="font-mono text-xs text-gray-400 dark:text-gray-500 lg:absolute lg:top-0 lg:left-0 lg:w-full"
+          >
+            {{ job.period }}
+          </p>
+          <h3
+            class="mt-1 text-sm font-semibold text-gray-900 dark:text-gray-100 lg:mt-3"
+          >
+            {{ job.role }}
+          </h3>
+          <p class="text-xs text-gray-500 dark:text-gray-400">
+            {{ job.company }}
+          </p>
+          <p class="text-xs text-gray-400 dark:text-gray-500">
+            {{ job.location }}
+          </p>
+        </li>
+      </ol>
     </section>
 
     <!-- Education -->
