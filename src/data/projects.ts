@@ -121,7 +121,6 @@ export const projects: Project[] = [
     links: {
       github: "https://github.com/snoozyman/snoozyman.eu",
     },
-    featured: true,
   },
   {
     slug: "ktd-website",
@@ -148,6 +147,7 @@ export const projects: Project[] = [
     links: {
       live: "https://www.kohtaodivers.com/",
     },
+    featured: true,
   },
   {
     slug: "quefy",
@@ -184,6 +184,7 @@ export const projects: Project[] = [
     links: {
       github: "https://github.com/Snoozyman/quefy",
     },
+    featured: true,
   },
   {
     slug: "ktd-booking",
@@ -215,6 +216,5 @@ export const projects: Project[] = [
     links: {
       //github: "https://github.com/Snoozyman/ktd-booking",
     },
-    featured: true,
   },
 ];
