@@ -1,9 +1,7 @@
 <script setup lang="ts">
 import { useHead } from "@unhead/vue";
-import BrandIcon from "../components/ui/BrandIcon.vue";
-import { GraduationCap, Code, Shield, ArrowRight, Mail } from "@lucide/vue";
+import { GraduationCap, Code, Shield, ArrowRight } from "@lucide/vue";
 import { projects } from "../data/projects";
-import { socialLinks } from "../data/social";
 
 const featured = projects.filter((p) => p.featured);
 
@@ -29,30 +27,6 @@ useHead({
 </script>
 
 <template>
-  <!-- Floating social sidebar -->
-  <aside
-    class="fixed left-8 top-1/2 hidden -translate-y-1/2 flex-col items-center gap-5 lg:flex"
-  >
-    <div class="h-20 w-px bg-gray-300 dark:bg-gray-700" />
-    <a
-      v-for="link in socialLinks"
-      :key="link.name"
-      :href="link.url"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 transition-colors"
-      :aria-label="link.name"
-    >
-      <BrandIcon
-        v-if="link.icon !== 'email'"
-        :icon="link.icon"
-        class="h-5 w-5"
-      />
-      <Mail v-else class="h-5 w-5" />
-    </a>
-    <div class="h-20 w-px bg-gray-300 dark:bg-gray-700" />
-  </aside>
-
   <main class="mx-auto max-w-5xl px-6 py-16">
     <!-- Hero -->
     <section class="relative mb-32 overflow-hidden">
@@ -69,7 +43,7 @@ useHead({
           Hello, I&rsquo;m
         </p>
         <h1
-          class="text-6xl font-bold leading-[1.05] tracking-tight text-gray-900 dark:text-gray-100 sm:text-7xl lg:text-8xl"
+          class="text-5xl font-bold leading-[1.05] tracking-tight text-gray-900 dark:text-gray-100 sm:text-7xl lg:text-8xl"
         >
           Snoozyman
         </h1>
