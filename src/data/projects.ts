@@ -2,6 +2,9 @@ import type { Project } from "../types";
 import mycelLight from "../assets/projects/mycel-light.webp";
 import mycelDark from "../assets/projects/mycel-dark.webp";
 import kastioCover from "../assets/projects/kastio.webp";
+import quefyLight from "../assets/projects/quefy-light.webp";
+import quefyDark from "../assets/projects/quefy-dark.webp";
+import ktdWebsiteCover from "../assets/projects/ktd-website.webp";
 
 export const projects: Project[] = [
   {
@@ -122,8 +125,13 @@ export const projects: Project[] = [
   },
   {
     slug: "ktd-website",
-    accent: "#0369a1",
-    icon: "globe",
+    accent: "#2a8f96",
+    image: {
+      light: ktdWebsiteCover,
+      alt: "The Koh Tao Divers home page",
+      width: 1424,
+      height: 890,
+    },
     title: "Koh Tao Divers — Website",
     description: "A modern, responsive website for a dive school.",
     longDescription:
@@ -143,8 +151,14 @@ export const projects: Project[] = [
   },
   {
     slug: "quefy",
-    accent: "#e11d48",
-    icon: "music",
+    accent: "#00c06a",
+    image: {
+      light: quefyLight,
+      dark: quefyDark,
+      alt: "The Quefy home page with a sample room queue",
+      width: 1424,
+      height: 890,
+    },
     title: "Quefy",
     description: "Multi-user YouTube and Spotify audio streaming rooms.",
     longDescription:
