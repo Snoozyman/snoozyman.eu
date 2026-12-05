@@ -29,7 +29,7 @@ watch(
 
 <template>
   <nav
-    class="sticky top-0 z-50 border-b border-gray-200 dark:border-gray-800 bg-white/80 dark:bg-[#16171d]/80 backdrop-blur-sm"
+    class="sticky top-0 z-50 border-b border-line bg-surface/80 backdrop-blur-sm"
   >
     <div class="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
       <router-link
@@ -80,7 +80,7 @@ watch(
     <div
       v-show="menuOpen"
       id="mobile-menu"
-      class="border-t border-gray-200 dark:border-gray-800 px-6 py-3 sm:hidden"
+      class="border-t border-line px-6 py-3 sm:hidden"
     >
       <router-link
         v-for="link in links"

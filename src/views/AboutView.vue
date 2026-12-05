@@ -106,7 +106,7 @@ useHead({
     <!-- Stats -->
     <section class="mb-32">
       <div
-        class="grid divide-y divide-gray-200 dark:divide-gray-800 rounded-xl border border-gray-200 dark:border-gray-800 sm:grid-cols-4 sm:divide-x sm:divide-y-0"
+        class="grid divide-y divide-line rounded-xl border border-line sm:grid-cols-4 sm:divide-x sm:divide-y-0"
       >
         <div class="p-8 text-center">
           <p class="text-3xl font-bold text-gray-900 dark:text-gray-100">
@@ -210,14 +210,14 @@ useHead({
           <div class="relative flex w-full items-center">
             <div
               v-if="i > 0"
-              class="h-0.5 flex-1 bg-gray-200 dark:bg-gray-800"
+              class="h-0.5 flex-1 bg-line"
             />
             <div
-              class="z-10 h-4 w-4 shrink-0 rounded-full border-2 border-purple-500 bg-white dark:bg-[#16171d]"
+              class="z-10 h-4 w-4 shrink-0 rounded-full border-2 border-purple-500 bg-surface"
             />
             <div
               v-if="i < 6 - 1"
-              class="h-0.5 flex-1 bg-gray-200 dark:bg-gray-800"
+              class="h-0.5 flex-1 bg-line"
             />
           </div>
           <div class="mt-3 text-center">
@@ -252,7 +252,7 @@ useHead({
 
       <div class="grid gap-6 sm:grid-cols-2">
         <div
-          class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1b23] p-6"
+          class="rounded-xl border border-line bg-card p-6"
         >
           <GraduationCap
             class="mb-3 h-6 w-6 text-purple-600 dark:text-purple-400"
@@ -274,7 +274,7 @@ useHead({
         </div>
 
         <div
-          class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1b23] p-6"
+          class="rounded-xl border border-line bg-card p-6"
         >
           <GraduationCap
             class="mb-3 h-6 w-6 text-gray-400 dark:text-gray-500"
@@ -299,7 +299,7 @@ useHead({
     <!-- Focus -->
     <section class="mb-32 grid gap-8 sm:grid-cols-2">
       <div
-        class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1b23] p-8"
+        class="rounded-xl border border-line bg-card p-8"
       >
         <Shield class="mb-4 h-6 w-6 text-purple-600 dark:text-purple-400" />
         <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100">
@@ -313,7 +313,7 @@ useHead({
       </div>
 
       <div
-        class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1b23] p-8"
+        class="rounded-xl border border-line bg-card p-8"
       >
         <Code class="mb-4 h-6 w-6 text-purple-600 dark:text-purple-400" />
         <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100">
@@ -330,7 +330,7 @@ useHead({
     <!-- Languages & Hobbies -->
     <section class="mb-32 grid gap-8 sm:grid-cols-2">
       <div
-        class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1b23] p-8"
+        class="rounded-xl border border-line bg-card p-8"
       >
         <Languages
           class="mb-4 h-6 w-6 text-purple-600 dark:text-purple-400"
@@ -355,7 +355,7 @@ useHead({
       </div>
 
       <div
-        class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1b23] p-8"
+        class="rounded-xl border border-line bg-card p-8"
       >
         <Heart class="mb-4 h-6 w-6 text-purple-600 dark:text-purple-400" />
         <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100">

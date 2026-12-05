@@ -6,7 +6,7 @@ import { Mail } from '@lucide/vue'
 
 <template>
   <footer
-    class="border-t border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-[#1a1b23]"
+    class="border-t border-line bg-gray-50 dark:bg-card"
   >
     <div
       class="mx-auto flex max-w-5xl flex-col items-center gap-4 px-6 py-8 sm:flex-row sm:justify-between"

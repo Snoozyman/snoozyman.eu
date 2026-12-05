@@ -1,15 +1,34 @@
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource-variable/jetbrains-mono";
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Surfaces and lines, switched with the .dark class on <html>. */
+:root {
+  --surface: #ffffff;
+  --card: #ffffff;
+  --line: oklch(92.8% 0.006 264.531);
+  /* Per-project accent; components set it inline from project data. */
+  --accent: #9333ea;
+}
+
+.dark {
+  --surface: #16171d;
+  --card: #1a1b23;
+  --line: oklch(28.5% 0.012 275);
+}
+
+@theme inline {
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+}
+
 @theme {
-  --color-accent: #aa3bff;
-  --color-accent-dark: #c084fc;
-  --color-surface: #ffffff;
-  --color-surface-dark: #16171d;
-  --color-muted: #9ca3af;
-  --color-heading: #08060d;
-  --color-heading-dark: #f3f4f6;
+  --font-display: "Space Grotesk Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
 }
 
 body {
@@ -17,4 +36,10 @@ body {
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
 }

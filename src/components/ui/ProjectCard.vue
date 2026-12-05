@@ -7,7 +7,7 @@ defineProps<{ project: Project }>()
 <template>
   <router-link
     :to="`/projects/${project.slug}`"
-    class="group block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1b23] p-6 transition-all hover:shadow-lg hover:border-purple-300 dark:hover:border-purple-700"
+    class="group block rounded-xl border border-line bg-card p-6 transition-all hover:shadow-lg hover:border-purple-300 dark:hover:border-purple-700"
   >
     <div class="flex items-start justify-between gap-4">
       <div>

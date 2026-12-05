@@ -75,7 +75,7 @@ useHead({
     <section class="mb-32">
       <div class="grid gap-6 sm:grid-cols-3">
         <div
-          class="group rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1b23] p-6 transition-all hover:shadow-md"
+          class="group rounded-xl border border-line bg-card p-6 transition-all hover:shadow-md"
         >
           <GraduationCap
             class="mb-4 h-6 w-6 text-purple-600 dark:text-purple-400"
@@ -89,7 +89,7 @@ useHead({
         </div>
 
         <div
-          class="group rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1b23] p-6 transition-all hover:shadow-md"
+          class="group rounded-xl border border-line bg-card p-6 transition-all hover:shadow-md"
         >
           <Code class="mb-4 h-6 w-6 text-purple-600 dark:text-purple-400" />
           <h3 class="font-semibold text-gray-900 dark:text-gray-100">
@@ -102,7 +102,7 @@ useHead({
         </div>
 
         <div
-          class="group rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1b23] p-6 transition-all hover:shadow-md"
+          class="group rounded-xl border border-line bg-card p-6 transition-all hover:shadow-md"
         >
           <Shield class="mb-4 h-6 w-6 text-purple-600 dark:text-purple-400" />
           <h3 class="font-semibold text-gray-900 dark:text-gray-100">
@@ -143,7 +143,7 @@ useHead({
           :to="`/projects/${project.slug}`"
           :class="[
             i === 0 ? 'sm:col-span-2 sm:grid sm:grid-cols-2 sm:gap-6' : '',
-            'group rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1b23] p-6 transition-all hover:shadow-lg hover:border-purple-300 dark:hover:border-purple-700',
+            'group rounded-xl border border-line bg-card p-6 transition-all hover:shadow-lg hover:border-purple-300 dark:hover:border-purple-700',
           ]"
         >
           <template v-if="i === 0">

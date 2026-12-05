@@ -31,7 +31,7 @@ useHead({
         :href="link.url"
         target="_blank"
         rel="noopener noreferrer"
-        class="flex items-center justify-between rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1b23] px-6 py-4 transition-all hover:shadow-md hover:border-purple-300 dark:hover:border-purple-700"
+        class="flex items-center justify-between rounded-xl border border-line bg-card px-6 py-4 transition-all hover:shadow-md hover:border-purple-300 dark:hover:border-purple-700"
       >
         <div class="flex items-center gap-3">
           <BrandIcon
