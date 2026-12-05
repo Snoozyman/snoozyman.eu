@@ -47,7 +47,7 @@ watch(
           class="hidden rounded-lg px-3 py-2 text-sm font-medium transition-colors sm:block"
           :class="
             isActive(link.path)
-              ? 'text-purple-600 dark:text-purple-400'
+              ? 'text-brand-600 dark:text-brand-400'
               : 'text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100'
           "
           :aria-current="isActive(link.path) ? 'page' : undefined"
@@ -89,7 +89,7 @@ watch(
         class="block rounded-lg px-3 py-2.5 text-base font-medium transition-colors"
         :class="
           isActive(link.path)
-            ? 'text-purple-600 dark:text-purple-400'
+            ? 'text-brand-600 dark:text-brand-400'
             : 'text-gray-600 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-gray-100'
         "
         :aria-current="isActive(link.path) ? 'page' : undefined"

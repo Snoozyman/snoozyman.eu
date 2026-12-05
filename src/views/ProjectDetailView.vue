@@ -103,7 +103,7 @@ useHead({
       </p>
       <router-link
         to="/projects"
-        class="mt-4 inline-block text-sm text-purple-600 dark:text-purple-400 hover:underline"
+        class="mt-4 inline-block text-sm text-brand-600 dark:text-brand-400 hover:underline"
       >
         &larr; Back to projects
       </router-link>

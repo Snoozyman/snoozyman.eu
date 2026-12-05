@@ -48,7 +48,7 @@ useHead({
           >
             From physical security
             <br />
-            <span class="text-purple-600 dark:text-purple-400"
+            <span class="text-brand-600 dark:text-brand-400"
               >to cyber security</span
             >
           </h1>
@@ -84,7 +84,7 @@ useHead({
 
       <div>
         <div
-          class="mb-4 inline-flex items-center gap-2 rounded-full bg-purple-100 dark:bg-purple-900/30 px-3 py-1 text-xs font-semibold text-purple-700 dark:text-purple-300"
+          class="mb-4 inline-flex items-center gap-2 rounded-full bg-brand-100 dark:bg-brand-900/30 px-3 py-1 text-xs font-semibold text-brand-700 dark:text-brand-300"
         >
           <Code class="h-3.5 w-3.5" />
           Now
@@ -137,7 +137,7 @@ useHead({
         </div>
         <div class="p-8 text-center">
           <p
-            class="text-3xl font-bold text-purple-600 dark:text-purple-400"
+            class="text-3xl font-bold text-brand-600 dark:text-brand-400"
           >
             &infin;
           </p>
@@ -175,8 +175,8 @@ useHead({
         >
           <span
             aria-hidden="true"
-            class="absolute top-1 -left-[9px] h-4 w-4 rounded-full border-2 border-purple-500 lg:static lg:mx-auto lg:mt-6 lg:block"
-            :class="i === 0 ? 'bg-purple-500' : 'bg-surface'"
+            class="absolute top-1 -left-[9px] h-4 w-4 rounded-full border-2 border-brand-500 lg:static lg:mx-auto lg:mt-6 lg:block"
+            :class="i === 0 ? 'bg-brand-500' : 'bg-surface'"
           />
           <p
             class="font-mono text-xs text-gray-400 dark:text-gray-500 lg:absolute lg:top-0 lg:left-0 lg:w-full"
@@ -216,7 +216,7 @@ useHead({
           class="rounded-xl border border-line bg-card p-6"
         >
           <GraduationCap
-            class="mb-3 h-10 w-10 rounded-lg bg-purple-50 p-2 text-purple-600 dark:bg-purple-500/10 dark:text-purple-400"
+            class="mb-3 h-10 w-10 rounded-lg bg-brand-50 p-2 text-brand-600 dark:bg-brand-500/10 dark:text-brand-400"
           />
           <h3
             class="font-semibold text-gray-900 dark:text-gray-100"
@@ -224,7 +224,7 @@ useHead({
             Laurea University of Applied Sciences
           </h3>
           <p
-            class="mt-1 text-sm font-medium text-purple-600 dark:text-purple-400"
+            class="mt-1 text-sm font-medium text-brand-600 dark:text-brand-400"
           >
             BBA, Cyber Security &mdash; 2024&ndash;present
           </p>
@@ -262,7 +262,7 @@ useHead({
       <div
         class="rounded-xl border border-line bg-card p-8"
       >
-        <Shield class="mb-4 h-10 w-10 rounded-lg bg-purple-50 p-2 text-purple-600 dark:bg-purple-500/10 dark:text-purple-400" />
+        <Shield class="mb-4 h-10 w-10 rounded-lg bg-brand-50 p-2 text-brand-600 dark:bg-brand-500/10 dark:text-brand-400" />
         <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100">
           Breaking things
         </h3>
@@ -276,7 +276,7 @@ useHead({
       <div
         class="rounded-xl border border-line bg-card p-8"
       >
-        <Code class="mb-4 h-10 w-10 rounded-lg bg-purple-50 p-2 text-purple-600 dark:bg-purple-500/10 dark:text-purple-400" />
+        <Code class="mb-4 h-10 w-10 rounded-lg bg-brand-50 p-2 text-brand-600 dark:bg-brand-500/10 dark:text-brand-400" />
         <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100">
           Building things
         </h3>
@@ -294,7 +294,7 @@ useHead({
         class="rounded-xl border border-line bg-card p-8"
       >
         <Languages
-          class="mb-4 h-10 w-10 rounded-lg bg-purple-50 p-2 text-purple-600 dark:bg-purple-500/10 dark:text-purple-400"
+          class="mb-4 h-10 w-10 rounded-lg bg-brand-50 p-2 text-brand-600 dark:bg-brand-500/10 dark:text-brand-400"
         />
         <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100">
           Languages
@@ -318,7 +318,7 @@ useHead({
       <div
         class="rounded-xl border border-line bg-card p-8"
       >
-        <Heart class="mb-4 h-10 w-10 rounded-lg bg-purple-50 p-2 text-purple-600 dark:bg-purple-500/10 dark:text-purple-400" />
+        <Heart class="mb-4 h-10 w-10 rounded-lg bg-brand-50 p-2 text-brand-600 dark:bg-brand-500/10 dark:text-brand-400" />
         <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100">
           Outside work
         </h3>
@@ -366,7 +366,7 @@ useHead({
       </p>
       <router-link
         to="/contact"
-        class="mt-3 inline-flex items-center gap-1.5 text-lg font-semibold text-purple-600 dark:text-purple-400 hover:underline"
+        class="mt-3 inline-flex items-center gap-1.5 text-lg font-semibold text-brand-600 dark:text-brand-400 hover:underline"
       >
         Get in touch
         <ArrowUpRight class="h-5 w-5" />

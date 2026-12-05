@@ -10,7 +10,7 @@
   --card: #ffffff;
   --line: oklch(92.8% 0.006 264.531);
   /* Per-project accent; components set it inline from project data. */
-  --accent: #9333ea;
+  --accent: #2f6f5e;
 }
 
 .dark {
@@ -24,6 +24,21 @@
   --color-card: var(--card);
   --color-line: var(--line);
   --color-accent: var(--accent);
+}
+
+/* Site accent: Mycel green. brand-600 is the exact Mycel colour; the rest share its hue. */
+@theme {
+  --color-brand-50: oklch(97.6% 0.014 172);
+  --color-brand-100: oklch(94.6% 0.03 172);
+  --color-brand-200: oklch(89.5% 0.05 172);
+  --color-brand-300: oklch(83% 0.072 172);
+  --color-brand-400: oklch(74% 0.09 172);
+  --color-brand-500: oklch(61% 0.092 172);
+  --color-brand-600: #2f6f5e;
+  --color-brand-700: oklch(41.5% 0.064 172);
+  --color-brand-800: oklch(35% 0.052 172);
+  --color-brand-900: oklch(29.5% 0.043 172);
+  --color-brand-950: oklch(20% 0.03 172);
 }
 
 @theme {

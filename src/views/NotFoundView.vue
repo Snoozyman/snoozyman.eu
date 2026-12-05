@@ -20,7 +20,7 @@ useHead({
     </p>
     <router-link
       to="/"
-      class="mt-8 rounded-lg bg-purple-600 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-purple-700"
+      class="mt-8 rounded-lg bg-brand-600 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-brand-700"
     >
       Go home
     </router-link>

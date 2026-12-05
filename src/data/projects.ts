@@ -105,7 +105,7 @@ export const projects: Project[] = [
   },
   {
     slug: "snoozyman-eu",
-    accent: "#9333ea",
+    accent: "#2f6f5e",
     icon: "layout",
     title: "snoozyman.eu",
     description:

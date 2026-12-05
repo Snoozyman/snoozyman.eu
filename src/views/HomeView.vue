@@ -106,7 +106,7 @@ useHead({
           class="group rounded-xl border border-line bg-card p-6 transition-all hover:shadow-md"
         >
           <GraduationCap
-            class="mb-4 h-10 w-10 rounded-lg bg-purple-50 p-2 text-purple-600 dark:bg-purple-500/10 dark:text-purple-400"
+            class="mb-4 h-10 w-10 rounded-lg bg-brand-50 p-2 text-brand-600 dark:bg-brand-500/10 dark:text-brand-400"
           />
           <h3 class="font-semibold text-gray-900 dark:text-gray-100">
             Studying
@@ -119,7 +119,7 @@ useHead({
         <div
           class="group rounded-xl border border-line bg-card p-6 transition-all hover:shadow-md"
         >
-          <Code class="mb-4 h-10 w-10 rounded-lg bg-purple-50 p-2 text-purple-600 dark:bg-purple-500/10 dark:text-purple-400" />
+          <Code class="mb-4 h-10 w-10 rounded-lg bg-brand-50 p-2 text-brand-600 dark:bg-brand-500/10 dark:text-brand-400" />
           <h3 class="font-semibold text-gray-900 dark:text-gray-100">
             Building
           </h3>
@@ -132,7 +132,7 @@ useHead({
         <div
           class="group rounded-xl border border-line bg-card p-6 transition-all hover:shadow-md"
         >
-          <Shield class="mb-4 h-10 w-10 rounded-lg bg-purple-50 p-2 text-purple-600 dark:bg-purple-500/10 dark:text-purple-400" />
+          <Shield class="mb-4 h-10 w-10 rounded-lg bg-brand-50 p-2 text-brand-600 dark:bg-brand-500/10 dark:text-brand-400" />
           <h3 class="font-semibold text-gray-900 dark:text-gray-100">
             Securing
           </h3>
@@ -177,7 +177,7 @@ useHead({
       <div class="mt-8 text-center sm:hidden">
         <router-link
           to="/projects"
-          class="inline-flex items-center gap-1 text-sm font-medium text-purple-600 dark:text-purple-400"
+          class="inline-flex items-center gap-1 text-sm font-medium text-brand-600 dark:text-brand-400"
         >
           All projects <ArrowRight class="h-3.5 w-3.5" />
         </router-link>
