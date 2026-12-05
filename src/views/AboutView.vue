@@ -26,13 +26,7 @@ useHead({
 <template>
   <main class="mx-auto max-w-5xl px-6 py-16">
     <!-- Hero -->
-    <section class="relative mb-32 overflow-hidden">
-      <span
-        class="absolute -top-20 right-[-3rem] select-none text-[16rem] font-black leading-none text-gray-100 dark:text-gray-800/40"
-      >
-        A
-      </span>
-
+    <section class="relative mb-32">
       <div class="relative grid gap-10 sm:grid-cols-[1fr_auto]">
         <div class="max-w-2xl">
           <p

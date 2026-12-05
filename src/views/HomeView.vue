@@ -3,8 +3,11 @@ import { useHead } from "@unhead/vue";
 import { GraduationCap, Code, Shield, ArrowRight } from "@lucide/vue";
 import { projects } from "../data/projects";
 import ProjectCard from "../components/ui/ProjectCard.vue";
+import ProjectCover from "../components/ui/ProjectCover.vue";
 
 const featured = projects.filter((p) => p.featured);
+// The hero shows the top featured project that has a real screenshot.
+const heroProject = featured.find((p) => p.image);
 
 // The first card spans the row; a last card that would sit alone spans it too.
 const isLoneLast = (i: number) =>
@@ -34,21 +37,17 @@ useHead({
 <template>
   <main class="mx-auto max-w-5xl px-6 py-16">
     <!-- Hero -->
-    <section class="relative mb-32 overflow-hidden">
-      <span
-        class="absolute -top-16 right-[-4rem] select-none text-[18rem] font-black leading-none text-gray-100 dark:text-gray-800/40"
-      >
-        S
-      </span>
-
+    <section
+      class="relative mb-32 lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] lg:items-center lg:gap-12"
+    >
       <div class="relative max-w-2xl">
         <p
-          class="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500"
+          class="mb-3 font-mono text-sm font-medium uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500"
         >
           Hello, I&rsquo;m
         </p>
         <h1
-          class="text-5xl font-bold leading-[1.05] tracking-tight text-gray-900 dark:text-gray-100 sm:text-7xl lg:text-8xl"
+          class="text-5xl font-bold leading-[1.05] tracking-tight text-gray-900 dark:text-gray-100 sm:text-7xl"
         >
           Snoozyman
         </h1>
@@ -74,6 +73,30 @@ useHead({
           </router-link>
         </div>
       </div>
+
+      <!-- Hero visual: the current main project, bleeding off the right edge -->
+      <router-link
+        v-if="heroProject"
+        :to="`/projects/${heroProject.slug}`"
+        :style="{ '--accent': heroProject.accent }"
+        class="group relative hidden lg:-mr-40 lg:block"
+        :aria-label="`${heroProject.title}: view project`"
+      >
+        <ProjectCover
+          :project="heroProject"
+          eager
+          class="rounded-xl border border-line shadow-2xl shadow-gray-900/10 transition-transform duration-300 group-hover:-translate-y-1 dark:shadow-black/40"
+        />
+        <p
+          class="mt-3 inline-flex items-center gap-1.5 font-mono text-xs text-gray-500 dark:text-gray-400"
+        >
+          <span class="h-1.5 w-1.5 rounded-full bg-accent" />
+          Now building: {{ heroProject.title }}
+          <ArrowRight
+            class="h-3 w-3 transition-transform group-hover:translate-x-0.5"
+          />
+        </p>
+      </router-link>
     </section>
 
     <!-- At a glance -->

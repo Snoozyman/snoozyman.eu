@@ -4,7 +4,7 @@ import AppFooter from './components/layout/AppFooter.vue'
 </script>
 
 <template>
-  <div class="flex min-h-screen flex-col bg-surface text-gray-900 dark:text-gray-100 transition-colors">
+  <div class="flex min-h-screen flex-col overflow-x-clip bg-surface text-gray-900 dark:text-gray-100 transition-colors">
     <AppNavBar />
     <div class="flex-1"><router-view /></div>
     <AppFooter />
