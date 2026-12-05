@@ -37,9 +37,17 @@ withDefaults(
         {{ label }}
       </p>
       <h3
-        class="font-semibold text-gray-900 dark:text-gray-100 transition-colors group-hover:text-accent-fg"
+        class="flex items-center gap-2.5 font-semibold text-gray-900 dark:text-gray-100 transition-colors group-hover:text-accent-fg"
         :class="wide ? 'text-2xl' : 'text-lg'"
       >
+        <img
+          v-if="project.logo"
+          :src="project.logo"
+          alt=""
+          aria-hidden="true"
+          class="shrink-0"
+          :class="wide ? 'h-8 w-8' : 'h-6 w-6'"
+        />
         {{ project.title }}
       </h3>
       <p

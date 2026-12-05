@@ -40,8 +40,15 @@ useHead({
         Project
       </p>
       <h1
-        class="mb-4 text-4xl font-bold tracking-tight text-gray-900 dark:text-gray-100"
+        class="mb-4 flex items-center gap-3 text-4xl font-bold tracking-tight text-gray-900 dark:text-gray-100"
       >
+        <img
+          v-if="project.logo"
+          :src="project.logo"
+          alt=""
+          aria-hidden="true"
+          class="h-11 w-11 shrink-0"
+        />
         {{ project.title }}
       </h1>
 

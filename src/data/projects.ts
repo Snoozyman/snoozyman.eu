@@ -1,6 +1,7 @@
 import type { Project } from "../types";
 import mycelLight from "../assets/projects/mycel-light.webp";
 import mycelDark from "../assets/projects/mycel-dark.webp";
+import mycelIcon from "../assets/projects/mycel-icon.svg";
 import kastioCover from "../assets/projects/kastio.webp";
 import quefyLight from "../assets/projects/quefy-light.webp";
 import quefyDark from "../assets/projects/quefy-dark.webp";
@@ -9,6 +10,7 @@ import ktdWebsiteCover from "../assets/projects/ktd-website.webp";
 export const projects: Project[] = [
   {
     slug: "mycel",
+    logo: mycelIcon,
     accent: "#2f6f5e",
     image: {
       light: mycelLight,

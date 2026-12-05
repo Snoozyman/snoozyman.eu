@@ -12,6 +12,8 @@ export interface Project {
   }
   /** Cover image; `dark` is swapped in when the site is in dark mode. */
   image?: ProjectImage
+  /** The project's own app icon, shown beside its title. */
+  logo?: string
   /** Project colour for its cover, hover border and labels (any CSS colour). */
   accent?: string
   /** Lucide icon shown on the fallback cover when there is no image. */
