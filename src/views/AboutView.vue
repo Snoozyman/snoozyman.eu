@@ -39,7 +39,7 @@ useHead({
       <div class="relative grid gap-10 sm:grid-cols-[1fr_auto]">
         <div class="max-w-2xl">
           <p
-            class="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500"
+            class="mb-3 font-mono text-sm font-medium uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500"
           >
             About
           </p>
@@ -202,7 +202,7 @@ useHead({
     <section class="mb-32">
       <div class="mb-10">
         <p
-          class="text-sm font-medium uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500"
+          class="font-mono text-sm font-medium uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500"
         >
           Education
         </p>
@@ -216,7 +216,7 @@ useHead({
           class="rounded-xl border border-line bg-card p-6"
         >
           <GraduationCap
-            class="mb-3 h-6 w-6 text-purple-600 dark:text-purple-400"
+            class="mb-3 h-10 w-10 rounded-lg bg-purple-50 p-2 text-purple-600 dark:bg-purple-500/10 dark:text-purple-400"
           />
           <h3
             class="font-semibold text-gray-900 dark:text-gray-100"
@@ -238,7 +238,7 @@ useHead({
           class="rounded-xl border border-line bg-card p-6"
         >
           <GraduationCap
-            class="mb-3 h-6 w-6 text-gray-400 dark:text-gray-500"
+            class="mb-3 h-10 w-10 rounded-lg bg-gray-100 p-2 text-gray-400 dark:bg-white/5 dark:text-gray-500"
           />
           <h3
             class="font-semibold text-gray-900 dark:text-gray-100"
@@ -262,7 +262,7 @@ useHead({
       <div
         class="rounded-xl border border-line bg-card p-8"
       >
-        <Shield class="mb-4 h-6 w-6 text-purple-600 dark:text-purple-400" />
+        <Shield class="mb-4 h-10 w-10 rounded-lg bg-purple-50 p-2 text-purple-600 dark:bg-purple-500/10 dark:text-purple-400" />
         <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100">
           Breaking things
         </h3>
@@ -276,7 +276,7 @@ useHead({
       <div
         class="rounded-xl border border-line bg-card p-8"
       >
-        <Code class="mb-4 h-6 w-6 text-purple-600 dark:text-purple-400" />
+        <Code class="mb-4 h-10 w-10 rounded-lg bg-purple-50 p-2 text-purple-600 dark:bg-purple-500/10 dark:text-purple-400" />
         <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100">
           Building things
         </h3>
@@ -294,7 +294,7 @@ useHead({
         class="rounded-xl border border-line bg-card p-8"
       >
         <Languages
-          class="mb-4 h-6 w-6 text-purple-600 dark:text-purple-400"
+          class="mb-4 h-10 w-10 rounded-lg bg-purple-50 p-2 text-purple-600 dark:bg-purple-500/10 dark:text-purple-400"
         />
         <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100">
           Languages
@@ -318,7 +318,7 @@ useHead({
       <div
         class="rounded-xl border border-line bg-card p-8"
       >
-        <Heart class="mb-4 h-6 w-6 text-purple-600 dark:text-purple-400" />
+        <Heart class="mb-4 h-10 w-10 rounded-lg bg-purple-50 p-2 text-purple-600 dark:bg-purple-500/10 dark:text-purple-400" />
         <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100">
           Outside work
         </h3>
@@ -334,7 +334,7 @@ useHead({
     <section class="mb-24">
       <div class="mb-10">
         <p
-          class="text-sm font-medium uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500"
+          class="font-mono text-sm font-medium uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500"
         >
           Toolbox
         </p>
@@ -345,7 +345,7 @@ useHead({
 
       <div v-for="cat in skillCategories" :key="cat.key" class="mb-8">
         <h3
-          class="mb-4 text-sm font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400"
+          class="mb-4 font-mono text-sm font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400"
         >
           {{ cat.label }}
         </h3>
