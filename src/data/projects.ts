@@ -6,6 +6,8 @@ import kastioCover from "../assets/projects/kastio.webp";
 import quefyLight from "../assets/projects/quefy-light.webp";
 import quefyDark from "../assets/projects/quefy-dark.webp";
 import ktdWebsiteCover from "../assets/projects/ktd-website.webp";
+import glimmerCover from "../assets/projects/glimmer.webp";
+import glimmerIcon from "../assets/projects/glimmer-icon.svg";
 
 export const projects: Project[] = [
   {
@@ -84,6 +86,34 @@ export const projects: Project[] = [
       live: "https://snoozyman.github.io/kastio/",
     },
     featured: true,
+  },
+  {
+    slug: "glimmer",
+    logo: glimmerIcon,
+    accent: "#8b5cf6",
+    image: {
+      light: glimmerCover,
+      alt: "Glimmer showing five WiZ lights in colour, white, scene, off and offline states",
+      width: 944,
+      height: 590,
+    },
+    title: "Glimmer",
+    description:
+      "Local control for WiZ smart bulbs from a browser, a desktop app or an Android phone.",
+    longDescription:
+      "Glimmer talks to WiZ bulbs directly over the local network, with no cloud account, app-store login or internet connection. A Rust core sends the bulbs' UDP commands and remembers them; the same Vue interface runs on top of it as a web app served by Axum (also as a Docker image) and as a Tauri app for Linux, Windows, macOS and Android.",
+    tags: ["Rust", "Vue", "TypeScript", "Tauri", "Axum", "Android", "Docker"],
+    highlights: [
+      "Finds bulbs with one click, or add one by its IP address",
+      "On, off, brightness, white temperature, colour and the bulbs' built-in scenes",
+      "Bulbs are remembered by MAC address, so names survive a new IP",
+      "Stays in sync with changes from a wall switch or another app",
+      "No telemetry; the API refuses cross-site requests and DNS rebinding",
+      "Released for Linux, Windows, macOS, Android and Docker",
+    ],
+    links: {
+      github: "https://github.com/Snoozyman/glimmer",
+    },
   },
   {
     slug: "nsh-vue",
